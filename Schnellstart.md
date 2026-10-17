@@ -23,4 +23,4 @@ Arbeitsbereiche von FBForge Connect. Die Hilfe steht auch ohne Verbindung zur Ve
 
 [Weiter: Verbinden und Profile](Verbinden-und-Profile)
 
-Stand 0.1.0-alpha.1.rc.1. Inhalt und Abbildung stammen aus der integrierten Anwendungshilfe.
+Stand 0.1.0-alpha.1.rc.1.

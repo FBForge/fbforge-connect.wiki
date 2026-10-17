@@ -24,4 +24,4 @@ Lokale PDF-Vorschau mit Seitensteuerung und auslesbarem Seitentext.
 
 [Weiter: Antworten testen](Antworten-testen)
 
-Stand 0.1.0-alpha.1.rc.1. Inhalt und Abbildung stammen aus der integrierten Anwendungshilfe.
+Stand 0.1.0-alpha.1.rc.1.

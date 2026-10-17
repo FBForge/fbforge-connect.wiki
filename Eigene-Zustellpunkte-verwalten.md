@@ -25,4 +25,4 @@ Verwaltung eigener TEST-Zustellpunkte mit getrennten Vorbereitungs- und Bestäti
 
 [Weiter: Event Log und Nachverfolgung](Event-Log-und-Nachverfolgung)
 
-Stand 0.1.0-alpha.1.rc.1. Inhalt und Abbildung stammen aus der integrierten Anwendungshilfe.
+Stand 0.1.0-alpha.1.rc.1.

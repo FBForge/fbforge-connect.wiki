@@ -22,4 +22,4 @@ Suchfelder, klar beschriftete Aktionen und strukturierte Inhalte unterstützen d
 - Schema-Labels werden aus verfügbaren Schemaquellen übernommen. Ohne solche Informationen zeigt die Anwendung die tatsächlichen technischen Feldnamen.
 - Diese Hilfe und alle Bilder werden mit der Anwendung ausgeliefert und funktionieren ohne Internetverbindung. Die Verbindung mit der TEST-API selbst benötigt Internet.
 
-Stand 0.1.0-alpha.1.rc.1. Inhalt und Abbildung stammen aus der integrierten Anwendungshilfe.
+Stand 0.1.0-alpha.1.rc.1.

@@ -26,4 +26,4 @@ Die Formularansicht eines fiktiven Antrags nach Entschlüsselung und technischer
 
 [Weiter: Vorgänge und Aufbewahrung](Vorgaenge-und-Aufbewahrung)
 
-Stand 0.1.0-alpha.1.rc.1. Inhalt und Abbildung stammen aus der integrierten Anwendungshilfe.
+Stand 0.1.0-alpha.1.rc.1.

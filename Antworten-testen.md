@@ -24,4 +24,4 @@ Ein geprüfter Antrag bildet die Grundlage für eine separate Antwort.
 
 [Weiter: BPMN und Prozessnachrichten](BPMN-und-Prozessnachrichten)
 
-Stand 0.1.0-alpha.1.rc.1. Inhalt und Abbildung stammen aus der integrierten Anwendungshilfe.
+Stand 0.1.0-alpha.1.rc.1.

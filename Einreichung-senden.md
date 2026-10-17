@@ -26,4 +26,4 @@ Eine fiktive Einreichung vorbereiten und vor dem Versand prüfen.
 
 [Weiter: Antrag empfangen und prüfen](Antrag-empfangen-und-pruefen)
 
-Stand 0.1.0-alpha.1.rc.1. Inhalt und Abbildung stammen aus der integrierten Anwendungshilfe.
+Stand 0.1.0-alpha.1.rc.1.

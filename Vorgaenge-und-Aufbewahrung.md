@@ -28,4 +28,4 @@ Ein lokal wieder geöffneter Antrag mit Formularansicht, Anlagen und getrennten 
 
 [Weiter: PDF, Bilder und Dateien](PDF-Bilder-und-Dateien)
 
-Stand 0.1.0-alpha.1.rc.1. Inhalt und Abbildung stammen aus der integrierten Anwendungshilfe.
+Stand 0.1.0-alpha.1.rc.1.
