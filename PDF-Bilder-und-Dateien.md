@@ -10,10 +10,10 @@ Lokale PDF-Vorschau mit Seitensteuerung und auslesbarem Seitentext.
 
 ## Schritt für Schritt
 
-1. Wähle bei einer PDF, PNG-, JPEG-, JSON-, XML- oder Textanlage „Ansehen“.
-2. Bei PDFs wechsle mit „Vorherige Seite“ und „Nächste Seite“. Unter „Seitentext lesen“ ist auslesbarer PDF-Text zugänglich. Für gescannte Seiten gibt es keine Texterkennung.
-3. Schließe die Vorschau per Schaltfläche oder Escape. Der Fokus kehrt zur auslösenden Schaltfläche zurück.
-4. Wenn eine Datei nicht dargestellt werden kann, lade das Original herunter. Öffne externe Programme nur bewusst und entsprechend deiner lokalen Sicherheitsregeln.
+1. Wählen Sie bei einer PDF, PNG-, JPEG-, JSON-, XML- oder Textanlage „Ansehen“.
+2. Bei PDFs wechseln Sie mit „Vorherige Seite“ und „Nächste Seite“. Unter „Seitentext lesen“ ist auslesbarer PDF-Text zugänglich. Für gescannte Seiten gibt es keine Texterkennung.
+3. Schließen Sie die Vorschau per Schaltfläche oder Escape. Der Fokus kehrt zur auslösenden Schaltfläche zurück.
+4. Wenn eine Datei nicht dargestellt werden kann, laden Sie das Original herunter. Öffnen Sie externe Programme nur bewusst und entsprechend Ihrer lokalen Sicherheitsregeln.
 
 ## Gut zu wissen
 
@@ -24,4 +24,4 @@ Lokale PDF-Vorschau mit Seitensteuerung und auslesbarem Seitentext.
 
 [Weiter: Antworten testen](Antworten-testen)
 
-Stand 0.1.0-dev.9. Inhalt und Abbildung stammen aus der integrierten Anwendungshilfe.
+Stand 0.1.0-alpha.1.rc.1. Inhalt und Abbildung stammen aus der integrierten Anwendungshilfe.

@@ -2,17 +2,17 @@
 
 **Integrationstests für FIT-Connect.**
 
-Hier findest du die bebilderte Anleitung für Entwickler, Integratoren und Mitarbeitende der öffentlichen Verwaltung. FBForge Connect ist ein unabhängiges Open-Source-Testwerkzeug und kein offizielles Produkt von FITKO.
+Hier finden Sie die bebilderte Anleitung für Entwickler, Integratoren und Mitarbeitende der öffentlichen Verwaltung. FBForge Connect ist ein unabhängiges Open-Source-Testwerkzeug und kein offizielles Produkt der FITKO.
 
-Verwende ausschließlich die TEST-Umgebung und fiktive Daten. Die Anwendung befindet sich in Entwicklung; diese Anleitung ist keine Alpha-Freigabe.
+Verwenden Sie ausschließlich die TEST-Umgebung und fiktive Daten. Die Anwendung befindet sich in Entwicklung; diese Anleitung ist keine Alpha-Freigabe.
 
-Die Texte und Abbildungen entsprechen der integrierten Offline-Hilfe von **0.1.0-dev.9**. Die Bildausschnitte zeigen fiktive Beispiele. Klicke auf ein Bild, um es vollständig zu öffnen.
+Die Texte und Abbildungen entsprechen der integrierten Offline-Hilfe von **0.1.0-alpha.1.rc.1**. Die Bildausschnitte zeigen fiktive Beispiele. Klicken Sie auf ein Bild, um es vollständig zu öffnen.
 
 ## Einstieg
 
-1. Lade den geprüften Entwicklungsbau über die [Projekt-Startseite](https://github.com/FBForge/fbforge-connect#einstieg).
-2. Beginne mit dem [Schnellstart](Schnellstart) und [Verbinden und Profile](Verbinden-und-Profile).
-3. Teste anschließend [Versand](Einreichung-senden), [Empfang](Antrag-empfangen-und-pruefen) und gegebenenfalls [Antworten](Antworten-testen).
+1. Laden Sie den geprüften Entwicklungsbau über die [Projekt-Startseite](https://github.com/FBForge/fbforge-connect#einstieg).
+2. Beginnen Sie mit dem [Schnellstart](Schnellstart) und [Verbinden und Profile](Verbinden-und-Profile).
+3. Testen Sie anschließend [Versand](Einreichung-senden), [Empfang](Antrag-empfangen-und-pruefen) und gegebenenfalls [Antworten](Antworten-testen).
 
 ## Alle Hilfethemen
 
@@ -31,6 +31,6 @@ Die Texte und Abbildungen entsprechen der integrierten Offline-Hilfe von **0.1.0
 
 ## Rückfragen und Sicherheit
 
-Fehler und Verbesserungsvorschläge kannst du in den [GitHub-Issues](https://github.com/FBForge/fbforge-connect/issues) melden. Beschreibe Version, API und den betroffenen Ablauf; veröffentliche keine Secrets, privaten Schlüssel oder echten Antragsdaten.
+Fehler und Verbesserungsvorschläge können Sie in den [GitHub-Issues](https://github.com/FBForge/fbforge-connect/issues) melden. Beschreiben Sie Version, API und den betroffenen Ablauf; veröffentlichen Sie keine Secrets, privaten Schlüssel oder echten Antragsdaten.
 
 Sicherheitsprobleme bitte über den [privaten Meldeweg](https://github.com/FBForge/fbforge-connect/blob/main/SECURITY.md) melden. Die [Projektlizenz](https://github.com/FBForge/fbforge-connect/blob/main/LICENSE) gilt auch für diese Anleitung.

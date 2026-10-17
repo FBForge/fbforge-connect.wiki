@@ -10,12 +10,12 @@ Die Formularansicht eines fiktiven Antrags nach Entschlüsselung und technischer
 
 ## Schritt für Schritt
 
-1. Verbinde den Fachverfahren-Zugang. Wähle einen eigenen Zustellpunkt und lade die passenden privaten Testschlüssel zum Entschlüsseln und Signieren.
-2. Lade verfügbare Einreichungen oder trage eine bekannte Einreichungs-ID ein. „Öffnen und prüfen“ lädt das Detail und versucht direkt die Entschlüsselung und Prüfung.
-3. Wenn Schlüssel oder Schemata fehlen, folge dem Hinweis im Empfang. Lade die fehlenden Dateien und starte „Inhalte entschlüsseln und prüfen“ erneut. Es wurde dabei noch nichts angenommen oder abgelehnt.
-4. Lies die Fachdaten direkt in der Formularansicht. Die Suche hilft bei umfangreichen Anträgen. Die Struktur- und Quelltextansicht bleiben verfügbar.
-5. Öffne unterstützte Anlagen über „Ansehen“ oder lade die unveränderte Datei herunter.
-6. Prüfe fachlich, ob der Antrag zum Testfall passt. Bereite dann „Annehmen“ oder „Ablehnen“ vor und kontrolliere die Bestätigung. Beim Ablehnen wird ein passender technischer Grund benötigt.
+1. Verbinden Sie den Fachverfahren-Zugang. Wählen Sie einen eigenen Zustellpunkt und laden Sie die passenden privaten Testschlüssel zum Entschlüsseln und Signieren.
+2. Laden Sie verfügbare Einreichungen oder tragen Sie eine bekannte Einreichungs-ID ein. „Öffnen und prüfen“ lädt das Detail und versucht direkt die Entschlüsselung und Prüfung.
+3. Wenn Schlüssel oder Schemata fehlen, folgen Sie dem Hinweis im Empfang. Laden Sie die fehlenden Dateien und starten Sie „Inhalte entschlüsseln und prüfen“ erneut. Es wurde dabei noch nichts angenommen oder abgelehnt.
+4. Lesen Sie die Fachdaten direkt in der Formularansicht. Die Suche hilft bei umfangreichen Anträgen. Die Struktur- und Quelltextansicht bleiben verfügbar.
+5. Öffnen Sie unterstützte Anlagen über „Ansehen“ oder laden Sie die unveränderte Datei herunter.
+6. Prüfen Sie fachlich, ob der Antrag zum Testfall passt. Bereiten Sie dann „Annehmen“ oder „Ablehnen“ vor und kontrollieren Sie die Bestätigung. Beim Ablehnen wird ein passender technischer Grund benötigt.
 7. Eine lokale Kopie bleibt unter „Vorgänge“ lesbar. Wenn die dauerhafte Aufbewahrung eingeschaltet ist, wird vor der Bestätigung die Sicherung geprüft.
 
 ## Gut zu wissen
@@ -26,4 +26,4 @@ Die Formularansicht eines fiktiven Antrags nach Entschlüsselung und technischer
 
 [Weiter: Vorgänge und Aufbewahrung](Vorgaenge-und-Aufbewahrung)
 
-Stand 0.1.0-dev.9. Inhalt und Abbildung stammen aus der integrierten Anwendungshilfe.
+Stand 0.1.0-alpha.1.rc.1. Inhalt und Abbildung stammen aus der integrierten Anwendungshilfe.

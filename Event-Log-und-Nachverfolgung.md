@@ -10,11 +10,11 @@ Suche anhand von Vorgangs-, Einreichungs- oder Antwort-ID.
 
 ## Schritt für Schritt
 
-1. Öffne den Event Log direkt aus einem Versandversuch, einem Empfangsdetail oder einem lokalen Vorgang. Bekannte Kennungen werden übernommen.
-2. Wähle die gewünschte Suche: Vorgang über Case-ID, Einreichung über Submission-ID oder Antwort über Reply-ID.
-3. Verbinde den passenden TEST-Zugang. Trage fehlende Kennungen vollständig ein und starte die Prüfung.
-4. Lies Ereignisse und Prüfhinweise. Bei längeren Verläufen lade die weiteren Seiten.
-5. Vergleiche nach einem ungewissen Schreibversuch zunächst die vorhandenen Ereignisse und den Serverzustand. Ein neuer Versand ist eine eigene bewusste Aktion.
+1. Öffnen Sie den Event Log direkt aus einem Versandversuch, einem Empfangsdetail oder einem lokalen Vorgang. Bekannte Kennungen werden übernommen.
+2. Wählen Sie die gewünschte Suche: Vorgang über Case-ID, Einreichung über Submission-ID oder Antwort über Reply-ID.
+3. Verbinden Sie den passenden TEST-Zugang. Tragen Sie fehlende Kennungen vollständig ein und starten Sie die Prüfung.
+4. Lesen Sie Ereignisse und Prüfhinweise. Bei längeren Verläufen laden Sie die weiteren Seiten.
+5. Vergleichen Sie nach einem ungewissen Schreibversuch zunächst die vorhandenen Ereignisse und den Serverzustand. Ein neuer Versand ist eine eigene bewusste Aktion.
 
 ## Gut zu wissen
 
@@ -23,4 +23,4 @@ Suche anhand von Vorgangs-, Einreichungs- oder Antwort-ID.
 
 [Weiter: Probleme verstehen und beheben](Probleme-verstehen-und-beheben)
 
-Stand 0.1.0-dev.9. Inhalt und Abbildung stammen aus der integrierten Anwendungshilfe.
+Stand 0.1.0-alpha.1.rc.1. Inhalt und Abbildung stammen aus der integrierten Anwendungshilfe.

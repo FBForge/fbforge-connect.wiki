@@ -2,19 +2,19 @@
 
 [Alle Hilfethemen](Home)
 
-Ein Profil bündelt einen TEST-Zugang, seine Rolle und API-Version. Gespeicherte Profile ersparen die erneute Eingabe nach einem Neustart.
+Ein Profil bündelt einen TEST-Zugang und seine API-Version. Gespeicherte Profile ersparen die erneute Eingabe nach einem Neustart.
 
-[![Verbindungsdialog mit Auswahl von API, Rolle und lokalem Profil. Zugangsdaten werden in der Anleitung nicht gezeigt.](https://raw.githubusercontent.com/wiki/FBForge/fbforge-connect/images/profiles.png)](https://raw.githubusercontent.com/wiki/FBForge/fbforge-connect/images/profiles.png)
+[![Verbindungsdialog für den TEST-Zugang und die optionale Profilspeicherung. Zugangsdaten werden in der Anleitung nicht gezeigt.](https://raw.githubusercontent.com/wiki/FBForge/fbforge-connect/images/profiles.png)](https://raw.githubusercontent.com/wiki/FBForge/fbforge-connect/images/profiles.png)
 
-Verbindungsdialog mit Auswahl von API, Rolle und lokalem Profil. Zugangsdaten werden in der Anleitung nicht gezeigt.
+Verbindungsdialog für den TEST-Zugang und die optionale Profilspeicherung. Zugangsdaten werden in der Anleitung nicht gezeigt.
 
 ## Schritt für Schritt
 
-1. Öffne „Verbinden“. Für einen einmaligen Test lasse das Speichern ausgeschaltet.
-2. Für wiederkehrende Tests aktiviere das Speichern und vergib einen verständlichen Namen, zum Beispiel „Musterfachverfahren v3“.
-3. Prüfe Rolle und API vor dem Verbinden. Nicht jede Funktion steht mit jeder Rolle oder API zur Verfügung.
-4. Unter den gespeicherten Profilen kannst du einen Zugang wieder öffnen, umbenennen, aktualisieren oder entfernen.
-5. Speichere Schlüsseländerungen im Profil und beachte Hinweise auf ausstehende Sicherungen. Bewahre zusätzlich eine eigene sichere Schlüsselsicherung auf.
+1. Öffnen Sie „Verbinden“. Für einen einmaligen Test lassen Sie das Speichern ausgeschaltet.
+2. Für wiederkehrende Tests aktivieren Sie das Speichern und vergeben Sie einen verständlichen Namen, zum Beispiel „Musterfachverfahren v3“.
+3. Prüfen Sie vor dem Verbinden, ob Zugang und API-Version zu Ihrem Test passen. Die Berechtigungen Ihres Zugangs bestimmen die verfügbaren Funktionen.
+4. Unter den gespeicherten Profilen können Sie einen Zugang wieder öffnen, umbenennen, aktualisieren oder entfernen.
+5. Speichern Sie Schlüsseländerungen im Profil und beachten Sie Hinweise auf ausstehende Sicherungen. Bewahren Sie zusätzlich eine eigene sichere Schlüsselsicherung auf.
 
 ## Gut zu wissen
 
@@ -25,4 +25,4 @@ Verbindungsdialog mit Auswahl von API, Rolle und lokalem Profil. Zugangsdaten we
 
 [Weiter: Einreichung senden](Einreichung-senden)
 
-Stand 0.1.0-dev.9. Inhalt und Abbildung stammen aus der integrierten Anwendungshilfe.
+Stand 0.1.0-alpha.1.rc.1. Inhalt und Abbildung stammen aus der integrierten Anwendungshilfe.
