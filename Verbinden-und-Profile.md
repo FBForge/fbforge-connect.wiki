@@ -25,4 +25,4 @@ Verbindungsdialog für den TEST-Zugang und die optionale Profilspeicherung. Zuga
 
 [Weiter: Einreichung senden](Einreichung-senden)
 
-Stand 0.1.0-alpha.1.rc.1.
+Stand 0.1.0-alpha.1.

@@ -4,7 +4,7 @@
 
 Eine Antwort benötigt ein beim ursprünglichen Versand angebotenes Antwortschema und den passenden nativen Schlüsselkontext.
 
-[![Ein geprüfter Antrag bildet die Grundlage für eine separate Antwort.](https://raw.githubusercontent.com/wiki/FBForge/fbforge-connect/images/receive.png)](https://raw.githubusercontent.com/wiki/FBForge/fbforge-connect/images/receive.png)
+[![Ein geprüfter Antrag bildet die Grundlage für eine separate Antwort.](https://raw.githubusercontent.com/wiki/FBForge/fbforge-connect/images/replies.png)](https://raw.githubusercontent.com/wiki/FBForge/fbforge-connect/images/replies.png)
 
 Ein geprüfter Antrag bildet die Grundlage für eine separate Antwort.
 
@@ -16,6 +16,45 @@ Ein geprüfter Antrag bildet die Grundlage für eine separate Antwort.
 4. Verbinden Sie wieder den ursprünglichen Onlinedienst-Zugang. Laden Sie die Antworten und prüfen Sie die gewünschte Antwort mit dem zu diesem Angebot gehörenden Schlüssel.
 5. Nehmen Sie die Antwort nach Prüfung an oder lehnen Sie sie mit passendem Grund ab. Auch Antworten bleiben als lokale Kopien in der Vorgangsablage erhalten.
 
+## Beispiele
+
+### JSON-Antwort
+
+Für das unten gezeigte Testschema. Eine Antwort bestätigt noch nicht die Annahme der ursprünglichen Einreichung.
+
+```json
+{
+  "status": "erhalten"
+}
+```
+
+### JSON-Antwortschema
+
+Speichern Sie dieses Schema als JSON-Datei. Bieten Sie beim ursprünglichen Versand urn:de:test mit application/json an. Eine URN ist eine Kennung und keine Downloadadresse. Laden Sie das Schema bei Bedarf lokal, bevor Sie die Antwortdaten prüfen.
+
+```json
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:de:test",
+  "title": "Testantwort",
+  "type": "object",
+  "properties": {
+    "status": {
+      "type": "string",
+      "enum": [
+        "erhalten",
+        "in_bearbeitung",
+        "abgeschlossen"
+      ]
+    }
+  },
+  "required": [
+    "status"
+  ],
+  "additionalProperties": false
+}
+```
+
 ## Gut zu wissen
 
 - Beliebige andere Schlüssel oder eine andere Sitzung ohne wiederhergestellten Antwortschlüssel können eine angebotene Antwort nicht entschlüsseln.
@@ -24,4 +63,4 @@ Ein geprüfter Antrag bildet die Grundlage für eine separate Antwort.
 
 [Weiter: BPMN und Prozessnachrichten](BPMN-und-Prozessnachrichten)
 
-Stand 0.1.0-alpha.1.rc.1.
+Stand 0.1.0-alpha.1.

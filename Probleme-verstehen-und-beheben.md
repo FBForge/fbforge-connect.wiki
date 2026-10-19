@@ -4,16 +4,16 @@
 
 Fehlermeldungen erklären den nächsten sinnvollen Schritt. Wiederholen Sie einen Schreibvorgang nicht unüberlegt.
 
-[![Der Empfang zeigt fehlende Schlüssel und Prüfhinweise direkt am Antrag.](https://raw.githubusercontent.com/wiki/FBForge/fbforge-connect/images/receive.png)](https://raw.githubusercontent.com/wiki/FBForge/fbforge-connect/images/receive.png)
+[![Der Empfang zeigt fehlende Schlüssel und Prüfhinweise direkt am Antrag.](https://raw.githubusercontent.com/wiki/FBForge/fbforge-connect/images/problems.png)](https://raw.githubusercontent.com/wiki/FBForge/fbforge-connect/images/problems.png)
 
 Der Empfang zeigt fehlende Schlüssel und Prüfhinweise direkt am Antrag.
 
 ## Schritt für Schritt
 
-1. „Key missing“: Laden Sie am ausgewählten Zustellpunkt einen passenden privaten Entschlüsselungsschlüssel. Ein öffentlicher JWK allein reicht nicht.
-2. Schlüssel abgewiesen: Vergleichen Sie Zustellpunkt, Verwendungszweck und aktuelle Schlüsselregistrierung. Alte Nachrichten können einen früheren privaten Schlüssel benötigen.
+1. „Key missing“: Laden Sie an der ausgewählten Destination einen passenden privaten Entschlüsselungsschlüssel. Ein öffentlicher JWK allein reicht nicht.
+2. Schlüssel abgewiesen: Vergleichen Sie Destination, Verwendungszweck und aktuelle Schlüsselregistrierung. Alte Nachrichten können einen früheren privaten Schlüssel benötigen.
 3. Schema nicht verfügbar: Prüfen Sie die Schema-URI in den Metadaten. Erlauben Sie bei Bedarf öffentliche Quellen oder laden Sie ein lokales Schema mit passender absoluter $id.
-4. Zugriff verweigert: Prüfen Sie Client-Rolle, API-Version und Zugehörigkeit des Zustellpunkts. Ein fremder Zustellpunkt wird durch seine ID nicht zu Ihrem eigenen.
+4. Zugriff verweigert: Prüfen Sie Client-Rolle, API-Version und Zugehörigkeit der Destination. Eine fremde Destination wird durch ihre ID nicht zu Ihrer eigenen.
 5. Lokaler Speicher voll oder nicht verfügbar: Geben Sie Speicherplatz frei beziehungsweise löschen Sie nicht benötigte Vorgangskopien. Bei aktivierter Aufbewahrung wird ohne erfolgreiche Sicherung keine neue Empfangsbestätigung gesendet.
 6. Bei einem unerwarteten Fehler öffnen Sie „Diagnose“, prüfen Sie den lokalen Anwendungskern und sehen Sie den Diagnosebericht vor dem Speichern an.
 
@@ -25,4 +25,4 @@ Der Empfang zeigt fehlende Schlüssel und Prüfhinweise direkt am Antrag.
 
 [Weiter: Tastatur und Lesbarkeit](Tastatur-und-Lesbarkeit)
 
-Stand 0.1.0-alpha.1.rc.1.
+Stand 0.1.0-alpha.1.

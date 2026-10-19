@@ -20,8 +20,8 @@ Lokale PDF-Vorschau mit Seitensteuerung und auslesbarem Seitentext.
 - PDFs und Bilder: höchstens 8 MiB für die Vorschau. PDFs: höchstens 50 Seiten und 20 Sekunden je Ladevorgang/Seite. Bilder: höchstens 16 Megapixel. Textvorschau: höchstens 2 MiB.
 - PDF-Skripte, Formulare, externe Verweise und eingebettete Dateien werden nicht ausgeführt oder geöffnet. Es gibt keine automatische Browser- oder Systemvorschau.
 - HTML, SVG, Office-Dateien und ausführbare Dateien werden ausschließlich als Download angeboten.
-- Importierte Dateien können höchstens 32 MiB groß sein; zusammen höchstens 64 MiB und 39 Anlagen. Drag-and-drop und Dateiauswahl sind gleichwertige Importwege.
+- Importierte Dateien können höchstens 32 MiB groß sein. Zusammen höchstens 64 MiB und 39 Anlagen. Drag-and-drop und Dateiauswahl sind gleichwertige Importwege.
 
 [Weiter: Antworten testen](Antworten-testen)
 
-Stand 0.1.0-alpha.1.rc.1.
+Stand 0.1.0-alpha.1.

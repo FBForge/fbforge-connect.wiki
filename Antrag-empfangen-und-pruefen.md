@@ -10,8 +10,8 @@ Die Formularansicht eines fiktiven Antrags nach Entschlüsselung und technischer
 
 ## Schritt für Schritt
 
-1. Verbinden Sie den Fachverfahren-Zugang. Wählen Sie einen eigenen Zustellpunkt und laden Sie die passenden privaten Testschlüssel zum Entschlüsseln und Signieren.
-2. Laden Sie verfügbare Einreichungen oder tragen Sie eine bekannte Einreichungs-ID ein. „Öffnen und prüfen“ lädt das Detail und versucht direkt die Entschlüsselung und Prüfung.
+1. Verbinden Sie den Fachverfahren-Zugang. Wählen Sie eine eigene Destination und laden Sie die passenden privaten Testschlüssel zum Entschlüsseln und Signieren.
+2. Laden Sie verfügbare Einreichungen oder tragen Sie eine bekannte Submission ID ein. „Öffnen und prüfen“ lädt das Detail und versucht direkt die Entschlüsselung und Prüfung.
 3. Wenn Schlüssel oder Schemata fehlen, folgen Sie dem Hinweis im Empfang. Laden Sie die fehlenden Dateien und starten Sie „Inhalte entschlüsseln und prüfen“ erneut. Es wurde dabei noch nichts angenommen oder abgelehnt.
 4. Lesen Sie die Fachdaten direkt in der Formularansicht. Die Suche hilft bei umfangreichen Anträgen. Die Struktur- und Quelltextansicht bleiben verfügbar.
 5. Öffnen Sie unterstützte Anlagen über „Ansehen“ oder laden Sie die unveränderte Datei herunter.
@@ -26,4 +26,4 @@ Die Formularansicht eines fiktiven Antrags nach Entschlüsselung und technischer
 
 [Weiter: Vorgänge und Aufbewahrung](Vorgaenge-und-Aufbewahrung)
 
-Stand 0.1.0-alpha.1.rc.1.
+Stand 0.1.0-alpha.1.

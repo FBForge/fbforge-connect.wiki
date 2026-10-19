@@ -2,11 +2,11 @@
 
 Anleitung für FIT-Connect TEST. Verwenden Sie eigene Testzugänge und fiktive Daten. Kein offizielles Produkt der FITKO.
 
-Stand 0.1.0-alpha.1.rc.1. Die Hilfe ist auch in der Anwendung verfügbar. Bilder lassen sich durch Anklicken vergrößern.
+Stand 0.1.0-alpha.1. Die Hilfe ist auch in der Anwendung verfügbar. Bilder lassen sich durch Anklicken vergrößern.
 
 ## Einstieg
 
-1. Laden Sie das Windows-Paket über die [Projektseite](https://github.com/FBForge/fbforge-connect#einstieg).
+1. Laden Sie das Windows-Paket über die [Projektseite](https://github.com/FBForge/fbforge-connect#installation).
 2. Beginnen Sie mit dem [Schnellstart](Schnellstart) und [Verbinden und Profile](Verbinden-und-Profile).
 3. Testen Sie anschließend [Versand](Einreichung-senden), [Empfang](Antrag-empfangen-und-pruefen) und gegebenenfalls [Antworten](Antworten-testen).
 
@@ -20,8 +20,9 @@ Stand 0.1.0-alpha.1.rc.1. Die Hilfe ist auch in der Anwendung verfügbar. Bilder
 - [PDF, Bilder und Dateien](PDF-Bilder-und-Dateien)
 - [Antworten testen](Antworten-testen)
 - [BPMN und Prozessnachrichten](BPMN-und-Prozessnachrichten)
-- [Eigene Zustellpunkte verwalten](Eigene-Zustellpunkte-verwalten)
+- [Eigene Destinations verwalten](Eigene-Destinations-verwalten)
 - [Event Log und Nachverfolgung](Event-Log-und-Nachverfolgung)
+- [Technische Aufrufe verstehen](Technische-Aufrufe-verstehen)
 - [Probleme verstehen und beheben](Probleme-verstehen-und-beheben)
 - [Tastatur und Lesbarkeit](Tastatur-und-Lesbarkeit)
 

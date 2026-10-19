@@ -11,7 +11,7 @@ Suchfelder, klar beschriftete Aktionen und strukturierte Inhalte unterstützen d
 ## Schritt für Schritt
 
 1. Wechseln Sie mit Tab und Umschalt+Tab zwischen Bedienelementen. Betätigen Sie Schaltflächen mit Eingabe oder Leertaste.
-2. Nutzen Sie die Bereichsauswahl links. Der aktuelle Bereich ist gekennzeichnet; nach dem Wechsel steht die Überschrift im Fokus.
+2. Nutzen Sie die Bereichsauswahl links. Der aktuelle Bereich ist gekennzeichnet. Nach dem Wechsel steht die Überschrift im Fokus.
 3. Schließen Sie Dialoge mit Escape oder „Schließen“. Vor einer Löschbestätigung ist „Abbrechen“ voreingestellt.
 4. Wählen Sie für Dateien die beschriftete Dateiauswahl, wenn Sie kein Drag-and-drop verwenden möchten. Im BPMN-Bereich steht eine textliche Auswahl neben dem Diagramm bereit.
 5. Nutzen Sie die Betriebssystem-Skalierung für größere Darstellung und den Hell-/Dunkel-Schalter für Ihr bevorzugtes Erscheinungsbild.
@@ -22,4 +22,4 @@ Suchfelder, klar beschriftete Aktionen und strukturierte Inhalte unterstützen d
 - Schema-Labels werden aus verfügbaren Schemaquellen übernommen. Ohne solche Informationen zeigt die Anwendung die tatsächlichen technischen Feldnamen.
 - Diese Hilfe und alle Bilder werden mit der Anwendung ausgeliefert und funktionieren ohne Internetverbindung. Die Verbindung mit der TEST-API selbst benötigt Internet.
 
-Stand 0.1.0-alpha.1.rc.1.
+Stand 0.1.0-alpha.1.
