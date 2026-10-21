@@ -15,5 +15,6 @@
 - [Technische Aufrufe verstehen](0.2-diagnostics)
 - [Probleme verstehen und beheben](0.2-problems)
 - [Tastatur und Lesbarkeit](0.2-accessibility)
+- [Testpakete und Schema-Vergleich](0.2-tools)
 
 [Anleitung für 0.1](Version-0.1)

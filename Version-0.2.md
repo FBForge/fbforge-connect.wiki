@@ -15,3 +15,4 @@ Vorschau für Version 0.2.0. Die veröffentlichte Version 0.1 hat eine [eigene A
 - [Technische Aufrufe verstehen](0.2-diagnostics)
 - [Probleme verstehen und beheben](0.2-problems)
 - [Tastatur und Lesbarkeit](0.2-accessibility)
+- [Testpakete und Schema-Vergleich](0.2-tools)
