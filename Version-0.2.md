@@ -1,6 +1,6 @@
 # Anleitung für 0.2
 
-Vorschau für Version 0.2.0. Die veröffentlichte Version 0.1 hat eine [eigene Anleitung](Version-0.1).
+Anleitung für Version 0.2.0. Die veröffentlichte Version 0.1 hat eine [eigene Anleitung](Version-0.1).
 
 - [Schnellstart](0.2-start)
 - [Verbinden und Profile](0.2-connection)

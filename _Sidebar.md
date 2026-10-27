@@ -1,6 +1,6 @@
 [**FBForge Connect · Anleitung**](Home)
 
-**0.2 · Vorschau**
+**0.2**
 
 - [Schnellstart](0.2-start)
 - [Verbinden und Profile](0.2-connection)

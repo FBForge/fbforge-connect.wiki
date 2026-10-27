@@ -1,6 +1,6 @@
 # FBForge Connect · Anleitung
 
 - [Version 0.1](Version-0.1)
-- [Version 0.2 mit aktuellen Bildern und Beispielen](Version-0.2) · Vorschau
+- [Version 0.2 mit aktuellen Bildern und Beispielen](Version-0.2)
 
 [Projektseite](https://fbforge.de/connect)
